@@ -30,7 +30,7 @@
     "openai": "^7.68.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.10",
     "@slack/cli-hooks": "^2.0.0",
     "@types/node": "^24.19.4",
     "typescript": "^7.0.2"
